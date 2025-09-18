@@ -1,0 +1,68 @@
+.video-wrap {
+  position: relative;
+  max-width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #111;
+  min-height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#canvas {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+  margin: auto;
+}
+
+.metric-label {
+  font-size: .85rem;
+  color: #bbb;
+}
+
+.metric-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #9d7ff5; /* morado pastel */
+}
+
+.log {
+  height: 160px;
+  overflow: auto;
+  background: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: .5rem;
+  padding: .5rem;
+  white-space: pre-wrap;
+}
+
+.btn-primary {
+  background-color: #9d7ff5;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #8664e6;
+}
+
+.btn-outline-primary {
+  color: #9d7ff5;
+  border-color: #9d7ff5;
+}
+
+.btn-outline-primary:hover {
+  background-color: #9d7ff5;
+  color: #fff;
+}
+
+/* Footer fijo */
+html, body { height: 100%; }
+body {
+  display: flex;
+  flex-direction: column;
+}
+main { flex: 1 0 auto; }
+.footer-stick { margin-top: auto !important; }

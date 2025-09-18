@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Detección de Gestos</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/styles.css" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-dark shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-light" href="#">Detección de Gestos</a>
+    </div>
+  </nav>
+
+  <!-- Main -->
+  <main class="container py-4">
+    <div class="row g-4 justify-content-center">
+      <!-- Video -->
+      <div class="col-lg-8">
+        <div class="card bg-dark-subtle shadow-sm border-0">
+          <div class="card-header">
+            <span class="fw-semibold">Video</span>
+          </div>
+          <div class="card-body d-flex flex-column align-items-center">
+            <div class="video-wrap">
+              <video id="video" playsinline autoplay muted class="d-none"></video>
+              <canvas id="canvas"></canvas>
+            </div>
+            <!-- Botones debajo del video -->
+            <div class="d-flex justify-content-center gap-3 mt-3">
+              <button id="btnStart" class="btn btn-primary btn-sm">Iniciar cámara</button>
+              <button id="btnStop"  class="d-none" disabled>Detener</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contadores -->
+      <div class="col-lg-4">
+        <div class="card bg-dark-subtle shadow-sm border-0">
+          <div class="card-header">
+            <span class="fw-semibold">Contadores</span>
+          </div>
+          <div class="card-body">
+            <div class="row text-center">
+              <div class="col-4">
+                <div class="metric">
+                  <div class="metric-label">Parpadeos</div>
+                  <div id="blinkCount" class="metric-value">0</div>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="metric">
+                  <div class="metric-label">Levantar Cejas</div>
+                  <div id="browCount" class="metric-value">0</div>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="metric">
+                  <div class="metric-label">Apertura de boca</div>
+                  <div id="mouthCount" class="metric-value">0</div>
+                </div>
+              </div>
+            </div>
+
+            <hr class="border-light">
+            <div class="d-flex justify-content-between">
+              <button id="btnReloadCfg" class="btn btn-outline-primary btn-sm">Reiniciar contadores</button>
+            </div>
+
+            <!-- Mantener el elemento pero oculto -->
+            <pre id="cfgPreview" class="d-none"></pre>
+          </div>
+        </div>
+
+        <div class="card bg-dark-subtle shadow-sm border-0 mt-3">
+          <div class="card-header">
+            <span class="fw-semibold">Acciones realizadas</span>
+          </div>
+          <div class="card-body">
+            <div id="log" class="log small bg-dark text-light border rounded"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light py-3 mt-5 footer-stick">
+    <div class="container text-center small">
+      © <span id="year"></span> | <strong>Brandon PM</strong>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- App -->
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

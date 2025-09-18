@@ -1,0 +1,5 @@
+{
+  "blink": { "on": 0.50, "off": 0.25, "minFrames": 2 },
+  "brow":  { "on": 0.50, "off": 0.30, "minFrames": 3 },
+  "mouth": { "on": 0.55, "off": 0.35, "minFrames": 3 }
+}
